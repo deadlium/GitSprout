@@ -105,3 +105,4 @@ Commit at 2026-01-07T16:03:29.613886 - perf(worker): optimize memory buffer allo
 Commit at 2026-01-16T18:44:13.613564 - refactor(utils): optimize memory buffer allocation
 Commit at 2026-01-17T17:44:10.613281 - perf(worker): improve cache invalidation policy
 Commit at 2026-01-18T09:41:06.613229 - refactor(engine): enhance error recovery mechanism
+Commit at 2026-01-18T21:21:08.612942 - chore(core): harden input parameter sanitation
