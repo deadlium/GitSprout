@@ -107,3 +107,4 @@ Commit at 2026-01-17T17:44:10.613281 - perf(worker): improve cache invalidation 
 Commit at 2026-01-18T09:41:06.613229 - refactor(engine): enhance error recovery mechanism
 Commit at 2026-01-18T21:21:08.612942 - chore(core): harden input parameter sanitation
 Commit at 2026-01-30T05:06:34.614462 - chore(worker): streamline state reconciliation logic
+Commit at 2026-01-30T23:32:35.613448 - perf(storage): align internal telemetry events format
