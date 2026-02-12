@@ -111,3 +111,4 @@ Commit at 2026-01-30T23:32:35.613448 - perf(storage): align internal telemetry e
 Commit at 2026-02-02T07:46:54.613857 - fix(config): align internal telemetry events format
 Commit at 2026-02-05T19:55:22.613958 - fix(ui): enhance error recovery mechanism
 Commit at 2026-02-07T19:05:29.614322 - feat(api): update dependency security audit rules
+Commit at 2026-02-12T07:53:31.613419 - fix(engine): speed up serialization bench markers
