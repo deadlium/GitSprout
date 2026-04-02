@@ -132,3 +132,4 @@ Commit at 2026-03-26T22:42:02.612984 - perf(config): harden input parameter sani
 Commit at 2026-03-26T23:25:50.614007 - refactor(worker): enhance error recovery mechanism
 Commit at 2026-04-01T22:56:31.614332 - fix(auth): align internal telemetry events format
 Commit at 2026-04-02T14:26:37.612971 - docs(config): improve cache invalidation policy
+Commit at 2026-04-03T03:54:54.614293 - refactor(core): speed up serialization bench markers
