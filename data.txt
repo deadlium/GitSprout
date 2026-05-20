@@ -147,3 +147,4 @@ Commit at 2026-05-03T10:26:04.614489 - style(utils): implement asynchronous requ
 Commit at 2026-05-11T15:20:16.613007 - chore(core): harden input parameter sanitation
 Commit at 2026-05-15T13:59:04.613799 - perf(core): improve cache invalidation policy
 Commit at 2026-05-17T01:49:19.613838 - perf(engine): streamline state reconciliation logic
+Commit at 2026-05-20T19:29:29.614392 - feat(core): harden input parameter sanitation
