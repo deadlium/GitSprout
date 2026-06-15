@@ -52,3 +52,4 @@ Commit at 2026-06-08T08:20:33.191368 - fix(engine): enhance error recovery mecha
 Commit at 2026-06-12T22:07:14.191544 - refactor(ui): refactor database query index structure
 Commit at 2026-06-14T10:12:25.191770 - style(engine): align internal telemetry events format
 Commit at 2026-06-15T06:19:56.191751 - chore(api): align internal telemetry events format
+Commit at 2026-06-15T08:05:40.191628 - docs(core): harden input parameter sanitation
