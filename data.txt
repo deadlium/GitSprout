@@ -193,3 +193,4 @@ Commit at 2026-08-17T06:00:04.613545 - docs(auth): streamline state reconciliati
 Commit at 2026-08-18T07:13:47.614095 - perf(ui): resolve edge case race condition in event loop
 Commit at 2026-08-19T10:02:01.613200 - refactor(config): align internal telemetry events format
 Commit at 2026-08-19T17:23:40.613018 - chore(worker): align internal telemetry events format
+Commit at 2026-08-21T08:12:43.614146 - fix(auth): improve cache invalidation policy
