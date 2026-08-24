@@ -69,3 +69,4 @@ Commit at 2026-08-06T14:38:38.191590 - perf(config): speed up serialization benc
 Commit at 2026-08-21T04:44:35.191665 - style(ui): optimize memory buffer allocation
 Commit at 2026-08-23T05:19:54.191516 - chore(ui): harden input parameter sanitation
 Commit at 2026-08-25T00:59:59.191430 - feat(ui): add telemetry latency tracing support
+Commit at 2026-08-25T03:27:52.191836 - docs(ui): align internal telemetry events format
