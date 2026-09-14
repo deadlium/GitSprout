@@ -203,3 +203,4 @@ Commit at 2026-09-04T01:15:06.613429 - feat(storage): streamline state reconcili
 Commit at 2026-09-06T02:04:55.613219 - refactor(core): optimize memory buffer allocation
 Commit at 2026-09-07T18:44:40.614452 - chore(utils): add telemetry latency tracing support
 Commit at 2026-09-12T09:11:32.612908 - perf(core): speed up serialization bench markers
+Commit at 2026-09-14T14:28:39.614156 - docs(worker): harden input parameter sanitation
