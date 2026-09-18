@@ -205,3 +205,4 @@ Commit at 2026-09-07T18:44:40.614452 - chore(utils): add telemetry latency traci
 Commit at 2026-09-12T09:11:32.612908 - perf(core): speed up serialization bench markers
 Commit at 2026-09-14T14:28:39.614156 - docs(worker): harden input parameter sanitation
 Commit at 2026-09-17T17:35:04.613329 - feat(api): add telemetry latency tracing support
+Commit at 2026-09-18T20:50:07.613977 - feat(storage): harden input parameter sanitation
